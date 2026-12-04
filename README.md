@@ -1,9 +1,9 @@
 # EXPERIMENT NO. 4 – HALF-WAVE AND FULL-WAVE BRIDGE RECTIFIERS
 
-| **Student Name** |  |
+| **Student Name** | Anish K |
 |:---|:---|
-| **Register Number** |  |
-| **Date** |  |
+| **Register Number** | 26019032 |
+| **Date** | 04-12-2026 |
 | **Batch / Section** |  |
 
 ---
