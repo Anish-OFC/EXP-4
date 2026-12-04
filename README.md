@@ -4,7 +4,7 @@
 |:---|:---|
 | **Register Number** | 26019032 |
 | **Date** | 27/11/26 |
-| **Batch / Section** |  |
+| **Batch / Section** | 26ODJ088 |
 
 ---
 
