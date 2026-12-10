@@ -68,59 +68,67 @@ The capacitor charges when the rectifier output rises and supplies current to th
 
 ## CIRCUIT DIAGRAMS
 
+The circuit, waveform, and tabulation screenshots below are embedded from the [provided EXP-4 example repository](https://github.com/aathish-16/EXP-4). They are reference images from that example, not screenshots or measurements from this report's own Proteus run.
+
 ### Half-wave rectifier without filter
 
-*Space reserved for circuit diagram.*
+![Half-wave rectifier circuit without filter](https://github.com/user-attachments/assets/a92c8e72-2cac-46ce-a1f5-6027e8a36c94)
 
 ### Half-wave rectifier with filter
 
-*Space reserved for circuit diagram.*
+![Half-wave rectifier circuit with filter](https://github.com/user-attachments/assets/d563b73d-4129-4538-8a70-5ab8f8f0a607)
 
 ### Full-wave bridge rectifier without filter
 
-*Space reserved for circuit diagram.*
+![Full-wave bridge rectifier circuit without filter](https://github.com/user-attachments/assets/625b2c34-09fd-484f-ad30-4018cfbcaf2c)
 
 ### Full-wave bridge rectifier with filter
 
-*Space reserved for circuit diagram.*
+![Full-wave bridge rectifier circuit with filter](https://github.com/user-attachments/assets/18e06425-d746-4674-bef8-76edcc81e203)
 
 ## SIMULATION AND WAVEFORMS USING PROTEUS
 
-Insert your own Proteus circuit screenshots and oscilloscope waveforms in the spaces below.
+The following waveform images are included as examples from the linked repository. Use your own Proteus captures if your submission requires evidence of your run.
 
 ### Half-wave rectifier
 
-**Circuit / simulation screenshot:**
+**Without filter:**
 
-*Space reserved for screenshot.*
+![Half-wave rectifier waveform without filter](https://github.com/user-attachments/assets/3a05324d-c71e-416c-9922-b15a0e5db7ca)
 
-**Input and output waveform:**
+![Additional half-wave rectifier waveform without filter](https://github.com/user-attachments/assets/8e7fad7e-e142-4d26-876b-1d5b96034d1f)
 
-*Space reserved for waveform screenshot.*
+**With filter:**
+
+![Half-wave rectifier waveform with filter](https://github.com/user-attachments/assets/dbe90499-41e9-469d-9f8b-d751cbd6de8a)
+
+![Additional half-wave rectifier waveform with filter](https://github.com/user-attachments/assets/d326c0ac-edfa-4e99-b8ba-8f4aea99bfbc)
+
+![Additional filtered half-wave rectifier waveform](https://github.com/user-attachments/assets/5485a3c4-857f-4136-ac94-da32f6ee9046)
 
 ### Full-wave bridge rectifier
 
-**Circuit / simulation screenshot:**
+**Without filter:**
 
-*Space reserved for screenshot.*
+![Bridge rectifier waveform without filter](https://github.com/user-attachments/assets/97b83b2a-46bc-4760-80d5-d5e3f35fedc5)
 
-**Input and output waveform:**
+![Additional bridge rectifier waveform without filter](https://github.com/user-attachments/assets/c267b501-244f-42dd-b132-767173a9168d)
 
-*Space reserved for waveform screenshot.*
+**With filter:**
 
-## NOTES
+![Bridge rectifier waveform with filter](https://github.com/user-attachments/assets/05a976a9-69db-437f-b976-1daa16fde6d7)
 
-*Space reserved for notes.*
+![Additional bridge rectifier waveform with filter](https://github.com/user-attachments/assets/57168406-4e48-4342-a629-587335addbf7)
 
-## TABULATION AND MODEL GRAPH
+![Additional filtered bridge rectifier waveform](https://github.com/user-attachments/assets/2422341e-4073-416e-8c60-399a9c131f20)
+
+## TABULATION
 
 ### Observation table
 
-*Space reserved for your observation / tabulation table. Enter the measured values from your experiment.*
+![Half-wave rectifier observation table from the example](https://github.com/user-attachments/assets/1f2d3714-2559-4c7a-8dc8-017d6166c000)
 
-### Model graph
-
-*Space reserved for model graph.*
+![Full-wave bridge rectifier observation table from the example](https://github.com/user-attachments/assets/76648bcf-2147-424b-aba1-3595882a980f)
 
 ## FORMULAE
 
