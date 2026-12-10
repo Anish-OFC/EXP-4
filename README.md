@@ -66,7 +66,7 @@ The capacitor branch is optional. Omit it for the unfiltered case; connect it in
 3. Add C = 470 µF in parallel with R_L. Observe the change in the output ripple.
 4. Build the four-diode bridge circuit and repeat the observations without and with the capacitor.
 5. Record the actual Proteus values for average output, RMS output, and peak-to-peak ripple. Keep the same source and load settings when comparing the four cases.
-6. Save screenshots of your own Proteus circuits and oscilloscope traces if your lab submission requires them.
+6. Save screenshots of your own Proteus circuits and oscilloscope traces if your lab submission requires experimental evidence. The example screenshots below are reference material only.
 
 ## Reference waveform and observation table
 
@@ -127,6 +127,62 @@ V_DC ≈ 15.57 − 0.33/2 ≈ 15.41 V
 - A bridge has two conducting diode drops in each half-cycle.
 - At a 50 Hz input, the bridge ripple repeats at 100 Hz, so a given capacitor generally produces less ripple than in a half-wave circuit.
 - The table values are theoretical references and estimates, not experimental readings; simulator models and assigned component values can change the results.
+
+## Screenshots supplied as examples
+
+The images in this section are embedded from the [teacher-provided EXP-4 example repository](https://github.com/aathish-16/EXP-4). They show that example's circuits, tables, and Proteus traces; they are included as reference material and are not screenshots or measurements from this repository's own simulation.
+
+### Circuit diagrams
+
+**Half-wave rectifier without filter**
+
+![Example half-wave rectifier circuit without filter](https://github.com/user-attachments/assets/a92c8e72-2cac-46ce-a1f5-6027e8a36c94)
+
+**Half-wave rectifier with filter**
+
+![Example half-wave rectifier circuit with filter](https://github.com/user-attachments/assets/d563b73d-4129-4538-8a70-5ab8f8f0a607)
+
+**Full-wave bridge rectifier without filter**
+
+![Example full-wave bridge rectifier circuit without filter](https://github.com/user-attachments/assets/625b2c34-09fd-484f-ad30-4018cfbcaf2c)
+
+**Full-wave bridge rectifier with filter**
+
+![Example full-wave bridge rectifier circuit with filter](https://github.com/user-attachments/assets/18e06425-d746-4674-bef8-76edcc81e203)
+
+### Example tabulation screenshots
+
+![Example half-wave rectifier tabulation](https://github.com/user-attachments/assets/1f2d3714-2559-4c7a-8dc8-017d6166c000)
+
+![Example full-wave bridge rectifier tabulation](https://github.com/user-attachments/assets/76648bcf-2147-424b-aba1-3595882a980f)
+
+### Proteus waveforms: half-wave rectifier without filter
+
+![Example half-wave rectifier waveform without filter](https://github.com/user-attachments/assets/3a05324d-c71e-416c-9922-b15a0e5db7ca)
+
+![Additional half-wave rectifier waveform without filter](https://github.com/user-attachments/assets/8e7fad7e-e142-4d26-876b-1d5b96034d1f)
+
+### Proteus waveforms: half-wave rectifier with filter
+
+![Example half-wave rectifier waveform with filter](https://github.com/user-attachments/assets/dbe90499-41e9-469d-9f8b-d751cbd6de8a)
+
+![Additional half-wave rectifier waveform with filter](https://github.com/user-attachments/assets/d326c0ac-edfa-4e99-b8ba-8f4aea99bfbc)
+
+![Additional half-wave rectifier filtered waveform](https://github.com/user-attachments/assets/5485a3c4-857f-4136-ac94-da32f6ee9046)
+
+### Proteus waveforms: bridge rectifier without filter
+
+![Example bridge rectifier waveform without filter](https://github.com/user-attachments/assets/97b83b2a-46bc-4760-80d5-d5e3f35fedc5)
+
+![Additional bridge rectifier waveform without filter](https://github.com/user-attachments/assets/c267b501-244f-42dd-b132-767173a9168d)
+
+### Proteus waveforms: bridge rectifier with filter
+
+![Example bridge rectifier waveform with filter](https://github.com/user-attachments/assets/05a976a9-69db-437f-b976-1daa16fde6d7)
+
+![Additional bridge rectifier waveform with filter](https://github.com/user-attachments/assets/57168406-4e48-4342-a629-587335addbf7)
+
+![Additional bridge rectifier filtered waveform](https://github.com/user-attachments/assets/2422341e-4073-416e-8c60-399a9c131f20)
 
 ## Result
 
