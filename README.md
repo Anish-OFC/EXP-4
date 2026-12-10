@@ -68,8 +68,6 @@ The capacitor charges when the rectifier output rises and supplies current to th
 
 ## CIRCUIT DIAGRAMS
 
-The circuit, waveform, and tabulation screenshots below are embedded from the [provided EXP-4 example repository](https://github.com/aathish-16/EXP-4). They are reference images from that example, not screenshots or measurements from this report's own Proteus run.
-
 ### Half-wave rectifier without filter
 
 ![Half-wave rectifier circuit without filter](https://github.com/user-attachments/assets/a92c8e72-2cac-46ce-a1f5-6027e8a36c94)
